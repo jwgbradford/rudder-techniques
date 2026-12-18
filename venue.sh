@@ -7,4 +7,4 @@ nmcli con add type wifi autoconnect yes con-name TP-Link_B7DA ssid TP-Link_B7DA 
 nmcli con add type wifi autoconnect yes con-name LACC_WiFi ssid LACC_WiFi wifi-sec.key-mgmt wpa-psk wifi-sec.psk @AshtonLong321@
 nmcli con add type wifi autoconnect yes con-name Guest ssid Guest wifi-sec.key-mgmt wpa-psk wifi-sec.psk bhsguest
 nmcli con add type wifi autoconnect yes con-name "Filton Community Centre" ssid "Filton Community Centre" wifi-sec.key-mgmt wpa-psk wifi-sec.psk nmdjseer
-nmcli con add type wifi autoconnect yes con-name "JIGSAW Thornbury" ssid "JIGSAW Thornbury" wifi-sec.key-mgmt wpa-psk wifi-sec.psk Youfit3nThornbury
+nmcli con add type wifi autoconnect yes con-name "Sensory" ssid "Sensory" wifi-sec.key-mgmt wpa-psk wifi-sec.psk SensWorle2026$
